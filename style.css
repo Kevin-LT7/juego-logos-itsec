@@ -1,0 +1,80 @@
+body {
+    background: linear-gradient(to right, black, white, black);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    height: 600px;
+    width: 1400px;
+    padding-top: 50px;
+    text-align: center;
+}
+
+.div_video {
+    grid-column-start: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    box-shadow:
+    0 -8px 25px -6px rgba(10, 53, 193, 0.7),  /* arriba */
+    0 8px 25px -6px rgba(10, 53, 193, 0.7),   /* abajo */
+    -8px 0 25px -6px rgba(10, 53, 193, 0.7);  /* izquierda */
+}
+
+.div_menu {
+    text-align: center;
+    background: linear-gradient(135deg ,rgb(15, 208, 214),rgb(14, 109, 218),rgb(12, 170, 190));
+    grid-column-start: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    opacity: 0.8;
+    font-size: 30px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow:
+    0 -8px 25px -5px rgba(10, 53, 193, 0.7),  /* arriba */
+    0 8px 25px -5px rgba(10, 53, 193, 0.7),   /* abajo */
+    8px 0 25px -5px rgba(10, 53, 193, 0.7);   /* derecha */
+
+
+}
+
+video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.6;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+h2
+{
+    background: linear-gradient(120deg,rgb(211, 11, 181),rgb(222, 18, 29),rgb(211, 11, 181));
+    border-radius: 10px;
+    padding: 5px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+h2:hover
+{
+    background: linear-gradient(120deg,rgb(228, 17, 77),rgb(196, 11, 11),rgb(228, 17, 77));
+    color: rgb(145, 145, 145);
+}
+p
+{
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+a
+{
+    color: black;
+    text-decoration: none;
+}
